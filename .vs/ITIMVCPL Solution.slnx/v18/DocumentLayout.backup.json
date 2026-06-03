@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\bll\\repository\\uniteofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\repository\\uniteofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\itimvcpl\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|solutionrelative:itimvcpl\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\itimvcpl\\helper\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|solutionrelative:itimvcpl\\helper\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\dal\\models\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\models\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\itimvcpl\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|solutionrelative:itimvcpl\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\itimvcpl\\views\\account\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|solutionrelative:itimvcpl\\views\\account\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|d:\\route(backend)\\mvc\\itimvcpl solution\\itimvcpl\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE64BD6-C7BF-07D7-B255-E4C5540D4A86}|ITIMVCPL\\ITIMVCPL.csproj|solutionrelative:itimvcpl\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 216,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UniteOfWork.cs",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\BLL\\Repository\\UniteOfWork.cs",
+              "RelativeDocumentMoniker": "BLL\\Repository\\UniteOfWork.cs",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\BLL\\Repository\\UniteOfWork.cs",
+              "RelativeToolTip": "BLL\\Repository\\UniteOfWork.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T20:03:31.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailSetting.cs",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Helper\\EmailSetting.cs",
+              "RelativeDocumentMoniker": "ITIMVCPL\\Helper\\EmailSetting.cs",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Helper\\EmailSetting.cs",
+              "RelativeToolTip": "ITIMVCPL\\Helper\\EmailSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T19:01:19.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Email.cs",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\DAL\\Models\\Email.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Email.cs",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\DAL\\Models\\Email.cs",
+              "RelativeToolTip": "DAL\\Models\\Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T19:01:16.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ITIMVCPL\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ITIMVCPL\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:17:50.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "ITIMVCPL\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "ITIMVCPL\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T08:42:48.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ForgetPassword.cshtml",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Views\\Account\\ForgetPassword.cshtml",
+              "RelativeDocumentMoniker": "ITIMVCPL\\Views\\Account\\ForgetPassword.cshtml",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Views\\Account\\ForgetPassword.cshtml",
+              "RelativeToolTip": "ITIMVCPL\\Views\\Account\\ForgetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T08:42:37.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "ITIMVCPL\\Controllers\\RoleController.cs",
+              "ToolTip": "D:\\Route(BackEnd)\\MVC\\ITIMVCPL Solution\\ITIMVCPL\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "ITIMVCPL\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T07:23:17.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

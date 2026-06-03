@@ -1,0 +1,11 @@
+﻿@model RoleViewModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+<div asp-validation-summary="All"></div>
+<h1>Create an Role </h1>
+<form asp-action="Create" method="post" >
+    <partial name="PartialViews/_CreateEditRolePartialView"></partial>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>

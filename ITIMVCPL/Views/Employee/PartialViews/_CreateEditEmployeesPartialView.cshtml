@@ -1,0 +1,52 @@
+﻿@model EmployeeViewModel
+@inject IUniteOfWork uniteOfWork
+
+@{
+    SelectList departments = new SelectList(uniteOfWork.DepartmentRepository.Index() , "Id", "Name", Model.DepartmentId);
+}
+
+
+
+<div class="mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control">
+    <span class="text-danger" asp-validation-for="Name"></span>
+</div>
+
+
+<div class="mb-3">
+    <label asp-for="Address" class="form-label"></label>
+    <input asp-for="Address" class="form-control">
+    <span class="text-danger" asp-validation-for="Address"></span>
+</div>
+
+
+
+<div class="mb-3">
+    <label asp-for="Age" class="form-label"></label>
+    <input asp-for="Age" class="form-control">
+    <span class="text-danger" asp-validation-for="Age"></span>
+</div>
+
+
+<div class="mb-3">
+    <label asp-for="Salary" class="form-label"></label>
+    <input asp-for="Salary" class="form-control">
+    <span class="text-danger" asp-validation-for="Salary"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="CreationDate" class="form-label"></label>
+    <input asp-for="CreationDate" class="form-control">
+    <span class="text-danger" asp-validation-for="CreationDate"></span>
+</div>
+
+
+<div class="mb-3">
+    <label asp-for="DepartmentId" class="form-label"></label>
+    <select asp-for="@Model.DepartmentId" asp-items="@departments" class="form-control">
+        <option value="@null">---Select Department--- </option>
+    </select>
+</div>
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>

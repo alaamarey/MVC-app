@@ -1,0 +1,81 @@
+﻿@model RegisterViewModel
+
+@{
+    ViewData["Title"] = "Register";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+
+<div asp-validation-summary="All" class="text-danger  list-unstyled" ></div>
+
+<form asp-action="Register" method="post" class="signin-form">
+
+    <div class="form-group mt-3">
+        <input asp-for="UserName" class="form-control" required>
+        <label class="form-control-placeholder" asp-for="UserName"></label>
+        <span asp-validation-for="UserName"  class="text-danger"></span>
+    </div>
+
+
+
+
+    <div class="form-group mt-3">
+        <input asp-for="Email" class="form-control" required>
+        <label class="form-control-placeholder" asp-for="Email"></label>
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+
+
+
+    <div class="form-group mt-3">
+        <input asp-for="PhoneNumber" class="form-control" required>
+        <label class="form-control-placeholder" asp-for="PhoneNumber"></label>
+        <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group mt-3">
+        <input asp-for="Address" class="form-control" required>
+        <label class="form-control-placeholder" asp-for="Address"></label>
+        <span asp-validation-for="Address" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <input asp-for="Password" class="form-control" required>
+        <label class="form-control-placeholder" asp-for="Password"></label>
+        <span toggle="#password-field" class="fa fa-fw fa-eye field-icon toggle-password"></span>
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <input asp-for="ConfirmPassword" class="form-control" required>
+        <label class="form-control-placeholder" asp-for="ConfirmPassword"></label>
+        <span toggle="#password-field" class="fa fa-fw fa-eye field-icon toggle-password"></span>
+        <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-3">
+        <select asp-for="Gender" asp-items="Html.GetEnumSelectList<Gender>()" class="form-control"></select>
+        <span asp-validation-for="Gender" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <button type="submit" class="form-control btn btn-primary rounded submit px-3">Sign Up</button>
+    </div>
+    @* <div class="form-group d-md-flex">
+        <div class="w-50 ">
+            <a asp-action="ForgetPassword">Forgot Password</a>
+        </div>
+    </div> *@
+</form>
+<p class="text-center">Already has an Account? <a data-toggle="tab" asp-action="Login">Sign In</a></p>
+
+@section ValidationSection
+{
+    <partial name="_ValidationScriptsPartial"></partial>
+}
+

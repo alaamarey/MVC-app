@@ -1,0 +1,13 @@
+﻿@model EmployeeViewModel
+
+@{
+    ViewData["Title"] = "Delete";
+}
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post"  class="my-5">
+
+<partial name="PartialViews/_DeleteDetailsEmployeePartialView"></partial>
+                        <div>
+                            <button type="submit" class="btn btn-danger">Delete</button> |
+                            <a asp-action="Index"> Cancle </a>
+                        </div>
+</form>

@@ -1,0 +1,70 @@
+﻿@model IEnumerable<DepartmentViewModel>
+@{
+    ViewData["Title"] = "Create";
+}
+
+@if (TempData["msg"] is not null)
+{
+    @* <div class="toast align-items-center" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+            <div class="toast-body">
+                @TempData["msg"]
+            </div>
+            <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+    </div> *@
+    <div class="bg-success  bg-opacity-50 flex justify-content-center mt-5 rounded-3 p-4">
+        @TempData["msg"]
+    </div>
+}
+
+
+
+<h1 class="text-center rounded-1  my-5 ">ALL DEPARTMENTS </h1>
+
+<form asp-action="Index" method="post" asp-route-searchName="searchName">
+    <div class="w-50 m-auto d-flex gap-2 mb-3 justify-content-center">
+        <input class=" form-control" type="search" placeholder="Search By Name.. " name="searchName" />
+        <button type="submit" class="btn-info btn">Search</button>
+    </div>
+</form>
+
+<div class="text-center">
+    <a asp-action="Create" class="btn btn-info mb-4 w-25 rounded-2 text-light ">Create </a>
+</div>
+
+
+
+
+@if (Model != null && Model.Any())
+{
+    <table class="table  table-hover table-info table-striped">
+        <thead>
+            <tr>
+                <th scope="col">No.</th>
+                <th scope="col">@Html.DisplayNameFor(d => d.Name)</th>
+                <th scope="col">@Html.DisplayNameFor(d => d.Description)</th>
+                <th scope="col">Details</th>
+                <th scope="col">Edit</th>
+                <th scope="col">Delete</th>
+            </tr>
+        </thead>
+        @foreach (var dept in Model)
+        {
+            <tbody>
+                <tr>
+                    <td>@dept.Code</td>
+                    <td>@dept.Name</td>
+                    <td>@dept.Description</td>
+                    <partial name="_ButtonsPartialView" model="@dept.Id.ToString()"></partial>
+                    </tr>
+                </tbody>
+            }
+        </table>
+    }
+else
+    {
+        <p class="p-4 m-3 bg-warning bg-opacity-25 rounded-3 ">Sorry No Departments ! </p>
+    }
+
+    

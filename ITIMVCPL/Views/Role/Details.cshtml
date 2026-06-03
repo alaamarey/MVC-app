@@ -1,0 +1,12 @@
+﻿@model RoleViewModel
+@{
+    ViewData["Title"] = "Details";
+}
+
+<div class="my-5">
+    <partial name="PartialViews/_DeleteDetailsRolePartialView"></partial>
+        <div>
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a> |
+            <a asp-action="Index" class="text-decoration-none"> BackToList</a>
+        </div>
+    </div>

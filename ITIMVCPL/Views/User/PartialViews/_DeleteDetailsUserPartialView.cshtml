@@ -1,0 +1,47 @@
+﻿@model UserViewModel
+
+
+@{
+    SelectList roles = new(Model.Roles);
+}
+
+
+<input asp-for="@Model.Id" hidden />
+
+<div class="mb-3">
+    <label asp-for="UserName" class="form-label"></label>
+    <input asp-for="UserName" class="form-control" readonly>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Email" class="form-label"></label>
+    <input asp-for="Email" class="form-control" readonly>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Address" class="form-label"></label>
+    <input asp-for="Address" class="form-control" readonly>
+</div>
+
+<div class="mb-3">
+    <label asp-for="PhoneNumber" class="form-label"></label>
+    <input asp-for="PhoneNumber" class="form-control" readonly>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Gender" class="form-label"></label>
+    <input asp-for="Gender" class="form-control" readonly>
+</div>
+
+@* <div class="mb-3">
+    <label asp-for="Password" class="form-label"></label>
+    <input asp-for="Password" class="form-control" readonly>
+</div> *@
+
+ 
+<div class="mb-3">
+    <label for="role" class="form-label">Roles</label>
+    <select id="role" asp-items="roles" class="form-control"></select>
+</div>
+
+ 

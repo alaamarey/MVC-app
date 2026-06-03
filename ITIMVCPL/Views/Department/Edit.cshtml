@@ -1,0 +1,16 @@
+﻿@model DepartmentViewModel
+@{
+    ViewData["Title"] = "Edit";
+}
+<div asp-validation-summary="All" class="text-danger"></div>
+<form asp-action="Edit" class="mb-3">
+    <partial name="PartialViews/_CreateEditDepartmentPartialView"></partial>
+        <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+
+    @section Scripts
+    {
+        <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+        <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    }

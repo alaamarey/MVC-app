@@ -1,0 +1,26 @@
+﻿ @model EmployeeViewModel 
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create an Employee </h1>
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    <partial name="PartialViews/_CreateEditEmployeesPartialView"></partial>
+    
+ 
+        <div class="mb-3">
+            <label asp-for="File" class="form-label"></label>
+            <input asp-for="File" type="file" class="form-control">
+                <span asp-validation-for="File"></span>
+            </div>
+
+       
+<button type="submit" class="btn btn-primary">Submit</button>
+ </form>
+
+@section Scripts
+{
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}

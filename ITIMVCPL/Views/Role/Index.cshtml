@@ -1,0 +1,55 @@
+﻿@model List<RoleViewModel>
+@{
+    ViewData["Title"] = "Index";
+    int count = 0;
+}
+
+<div class="flex justify-content-between">
+
+    <a asp-action="Create" class="btn btn-info my-3">Create </a>
+    <a asp-action="AssignRoleToUser" class="btn btn-info my-3">Add Role To User </a>
+</div>
+
+
+<form asp-action="Index" method="post" asp-route-searchName="searchName">
+    <div class="w-50 m-auto my-5 d-flex gap-2 mb-3 justify-content-center">
+        <input class=" form-control" type="search" placeholder="Search By Name.. " name="searchName" />
+        <button type="submit" class="btn-info btn">Search</button>
+    </div>
+</form>
+
+
+@if (Model != null && Model.Any())
+{
+    <table class="table  table-hover table-info table-striped">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col"><i class="fa-solid fa-users fa-xl text-success"></i></th>
+                <th scope="col">Details</th>
+                <th scope="col">Edit</th>
+                <th scope="col">Delete</th>
+            </tr>
+        </thead>
+        @foreach (var role in Model)
+        {
+            <tbody>
+                <tr>
+                    <td>
+                        @{
+                            count++;
+                        }
+                    </td>
+                    <td>@role.Name</td>
+                    <partial name="_ButtonsPartialView" model="@role.Id"></partial>
+                    </tr>
+                </tbody>
+            }
+        </table>
+    }
+else
+    {
+        <p class="p-4 m-3 bg-warning bg-opacity-25 rounded-3 ">Sorry No Roles ! </p>
+    }
+
+    

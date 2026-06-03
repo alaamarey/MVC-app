@@ -1,0 +1,16 @@
+﻿@model UserViewModel
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "~/Views/Shared/_MyOwnLayout.cshtml";
+}
+
+<h1>Delete</h1>
+
+<form asp-action="ConfirmDelete" asp-route-id="@Model.Id" method="post">
+
+    <partial name="PartialViews/_DeleteDetailsUserPartialView"></partial>
+        <div>
+            <button type="submit" class="btn btn-danger">Delete</button> |
+            <a asp-action="Index"> Cancle </a>
+        </div>
+    </form>

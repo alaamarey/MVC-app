@@ -1,0 +1,15 @@
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\bin\Debug\net8.0\BLL.deps.json
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\bin\Debug\net8.0\BLL.dll
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\bin\Debug\net8.0\BLL.pdb
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\bin\Debug\net8.0\DAL.dll
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\bin\Debug\net8.0\DAL.pdb
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.csproj.AssemblyReference.cache
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.AssemblyInfoInputs.cache
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.AssemblyInfo.cs
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.csproj.CoreCompileInputs.cache
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.csproj.Up2Date
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.dll
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\refint\BLL.dll
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\BLL.pdb
+D:\Route(BackEnd)\MVC\ITIMVCPL Solution\BLL\obj\Debug\net8.0\ref\BLL.dll

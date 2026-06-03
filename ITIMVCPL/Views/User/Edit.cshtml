@@ -1,0 +1,15 @@
+﻿@model UserViewModel
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_MyOwnLayout.cshtml";
+}
+
+
+<form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+    <div class="my-4 ">
+ 
+        <partial name="PartialViews/_CreateEditUserPartialView"></partial>
+            <button type="submit" class="btn btn-primary">Edit</button>
+        </div>
+    </form>
+

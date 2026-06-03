@@ -1,0 +1,35 @@
+﻿@model DepartmentViewModel
+
+<input asp-for="Id" hidden/>
+
+
+<div class="mb-3">
+    <label asp-for="Code" class="form-label"></label>
+    <input asp-for="Code" class="form-control" readonly />
+</div>
+
+<div class="mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" readonly>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Description" class="form-label"></label>
+    <input asp-for="Description" class="form-control" readonly />
+</div>
+
+
+<div>
+
+    @if (Model.EmployeesName is not null && Model.EmployeesName.Any())
+    {
+        <label asp-for="EmployeesName" class="form-label"></label>
+        <ul class="list-unstyled">
+            @foreach (var empName in Model.EmployeesName)
+            {
+                <il class="form-control mt-1">@empName</il>
+            }
+        </ul>
+
+    }
+</div>

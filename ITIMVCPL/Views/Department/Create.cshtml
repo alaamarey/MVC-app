@@ -1,0 +1,15 @@
+﻿@model DepartmentViewModel
+@{
+    ViewData["Title"] = "Create";
+}
+<form asp-action="Create" class="my-5">
+ <partial name="PartialViews/_CreateEditDepartmentPartialView"></partial>
+ <button type="submit" class="btn btn-primary">Submit</button> |
+ <a class="text-decoration-none"  asp-action="Index">BackToList</a>
+</form>
+
+    @section Scripts
+    {
+        <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+        <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    }

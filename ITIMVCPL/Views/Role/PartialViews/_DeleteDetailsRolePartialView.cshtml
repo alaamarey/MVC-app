@@ -1,0 +1,18 @@
+﻿@model RoleViewModel
+
+@{
+    SelectList users = new(Model.Users);
+}
+<input hidden name="@Model.Id" />
+<div class="mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" readonly>
+</div>
+
+
+<div class="mb-3">
+    <label for="role" class="form-label">Users</label>
+    <select id="role" asp-items="users" class="form-control"></select>
+</div>
+
+ 
